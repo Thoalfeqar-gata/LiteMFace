@@ -236,23 +236,6 @@ Open `LiteMFace Model Testing.ipynb` to:
 * Export `LiteMFace-B` / `LiteMFace-S` to **ONNX (`opset_version=17`, FP32)** for edge deployment with ONNX Runtime (e.g., Raspberry Pi 400).
 * Generate **Grad-CAM** attention maps over `model.feature_fusion` for each task subnet.
 
----
-
-## Citation
-
-If you find this repository or paper useful in your research, please cite:
-
-```bibtex
-@article{jarullah2026litemface,
-  title={LiteMFace: A Parameter-Efficient Framework for Real-Time Multi-Task Face Analysis},
-  author={Jarullah, Thoalfeqar Gatea and Mohammad, Ahmad Saeed},
-  journal={IoT},
-  year={2026},
-  publisher={MDPI}
-}
-```
-
----
 
 ## Acknowledgments
 

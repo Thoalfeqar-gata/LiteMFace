@@ -243,4 +243,4 @@ This work was supported by the Department of Computer Engineering, College of En
 
 ## License
 
-This project is released under the MIT License (update as needed). The accompanying manuscript is submitted under the Creative Commons Attribution (CC BY) license.
+This project is released under the MIT License. The accompanying manuscript is submitted under the Creative Commons Attribution (CC BY) license.

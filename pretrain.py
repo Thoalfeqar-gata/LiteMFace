@@ -12,7 +12,7 @@ from torchvision import transforms
 from torch.optim import lr_scheduler
 from lightning.pytorch import loggers 
 from augmentation import Augmenter
-from configs.pretrain_caformer_m36_glint360k_adaface import config # change the config to change the script's behaviour
+from configs.pretrain_davit_t_ms1mv2_adaface import config # change the config to change the script's behaviour
 from multitask.face_recognition_subnet import FaceRecognitionEmbeddingSubnet
 
 

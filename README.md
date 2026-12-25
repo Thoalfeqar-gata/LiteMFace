@@ -2,7 +2,7 @@
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-Edge%20Ready-005CED?logo=onnx&logoColor=white)](https://onnxruntime.ai/)
-[![Paper](https://img.shields.io/badge/MDPI%20IoT-Submitted%202026-blue)](#citation)
+[![Paper](https://img.shields.io/badge/MDPI%20IoT-Submitted%202026-blue)](https://www.mdpi.com/2624-831X/7/4/110)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](#license)
 
 Official PyTorch implementation of **LiteMFace**, a parameter-efficient multi-task face analysis framework designed for real-time edge deployment. From a single `112×112` facial image, LiteMFace simultaneously performs **7 face analysis tasks**:
@@ -236,6 +236,25 @@ Open `LiteMFace Model Testing.ipynb` to:
 * Export `LiteMFace-B` / `LiteMFace-S` to **ONNX (`opset_version=17`, FP32)** for edge deployment with ONNX Runtime (e.g., Raspberry Pi 400).
 * Generate **Grad-CAM** attention maps over `model.feature_fusion` for each task subnet.
 
+## Citation
+
+If you find this work useful in your research, please consider citing:
+
+```bibtex
+@Article{iot7040110,
+AUTHOR = {Jarullah, Thoalfeqar Gatea and Mohammad, Ahmad Saeed},
+TITLE = {LiteMFace: A Parameter-Efficient Framework for Real-Time Multi-Task Face Analysis},
+JOURNAL = {IoT},
+VOLUME = {7},
+YEAR = {2026},
+NUMBER = {4},
+ARTICLE-NUMBER = {110},
+URL = {https://www.mdpi.com/2624-831X/7/4/110},
+ISSN = {2624-831X},
+DOI = {10.3390/iot7040110}
+}
+```
+ 
 
 ## Acknowledgments
 
